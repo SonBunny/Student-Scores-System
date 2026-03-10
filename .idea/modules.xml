@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/ScoreSystem/ScoreSystem.iml" filepath="$PROJECT_DIR$/ScoreSystem/ScoreSystem.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Student-Scores-System.iml" filepath="$PROJECT_DIR$/.idea/Student-Scores-System.iml" />
+    </modules>
+  </component>
+</project>
